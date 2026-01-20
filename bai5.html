@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<input type="text" id="kiemtra">
+<input type="text" id="giuaki">
+<input type="text" id="cuoiki">
+<button onclick="tinh()">Kiểm tra</button>
+<script>
+    function tinh() {
+        let kiemtra = Number(document.getElementById('kiemtra').value);
+        let giuaki = Number(document.getElementById('giuaki').value);
+        let cuoiki = Number(document.getElementById('cuoiki').value);
+        let hocluc = (kiemtra + giuaki + cuoiki) / 3;
+        if (hocluc >= 8.0) {
+            alert('Giỏi')
+        } else if (hocluc >= 6.5) {
+            alert('Khá')
+        } else if (hocluc >= 5.0) {
+            alert('Trung bình')
+        } else {
+            alert('Yếu')
+        }
+    }
+</script>
+</body>
+</html>

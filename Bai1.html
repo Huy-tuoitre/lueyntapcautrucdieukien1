@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<input type="text" id="a">
+<input type="text" id="b">
+<button onclick="kiemtra()">kiểm tra</button>
+<script>
+
+    function kiemtra() {
+        let a = document.getElementById("a").value;
+        let b = document.getElementById("b").value;
+        if (a % b == 0) {
+            alert('A chia hết cho B')
+        } else {
+            alert('A không chia hết cho B')
+        }
+    }
+
+
+</script>
+</body>
+</html>

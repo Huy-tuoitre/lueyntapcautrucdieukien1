@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h2>Nhập đơn đã bán được là:</h2>
+<input type="text" id="doanhthu">
+<button onclick="kiemtra()">Kiểm Tra</button>
+<script>
+  function kiemtra(){
+    let doanhthu = Number(document.getElementById('doanhthu').value);
+    let hoahong = doanhthu * 500;
+    alert ('Hoa hồng nhân được là:  ' + hoahong+ ' VND')
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<input type="number" id="so" >
+<button onclick="kiemtra()">Kiểm Tra</button>
+<script>
+  function kiemtra(){
+      let so = document.getElementById('so').value;
+      if (so == 0){
+          alert ('Giá trị bằng 0')
+      } else if (so < 0) {
+          alert ('Giá trị nhỏ hơn 0')
+      } else {
+          alert ('Giá trị lớn hơn 0')
+      }
+  }
+</script>
+</body>
+</html>
